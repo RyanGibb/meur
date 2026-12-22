@@ -223,6 +223,11 @@ blockquote {
 	color: var(--link-hover-color);
 }
 
+.para-anchor {
+	width: 1em;
+	margin-left: -1em;
+}
+
 .footnote-back {
 	text-decoration: none;
 	color: var(--link-color);
